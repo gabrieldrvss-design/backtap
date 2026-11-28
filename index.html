@@ -13,7 +13,7 @@
 </head>
 <body>
   <h1>GestureFlow Privacy Policy</h1>
-  <p><strong>Effective date:</strong> October 31, 2026</p>
+  <p><strong>Effective date:</strong> November 28, 2026</p>
   <p>This policy applies to <strong>GestureFlow</strong> (formerly BackTap), Android package <code>com.gabriel.backtap</code>, provided by <strong>Gabriel31</strong> (“we” or “the developer”). For privacy questions or deletion requests, contact <a href="mailto:gabrieldrvss@gmail.com">gabrieldrvss@gmail.com</a>.</p>
 
   <h2>Overview</h2>
@@ -22,8 +22,9 @@
 
   <h2>Accessibility and device controls</h2>
   <p>With your permission, GestureFlow uses Android’s Accessibility Service to recognize supported inputs, display gesture controls, and perform actions you configure, including navigation, screenshots, opening apps and shortcuts, media controls, and routines. It can inspect the active app and accessibility windows, including keyboard visibility, to apply per-app blocking and context rules. It does not use this access to collect typed text or upload screen content to the developer.</p>
+  <p>When you trigger Scan QR code on screen, GestureFlow briefly captures the visible screen and looks for a QR code on your device. The scan does not save or upload the screen image, and it cannot read protected screen content. The decoded result is shown in a preview. It is only placed on the clipboard or passed to an app that opens web links if you choose to copy it or open the link.</p>
   <p>If you configure the action to read the last notification aloud, the app reads available notification text from accessibility events and temporarily holds the latest eligible text in memory. The text is passed to your selected Android text-to-speech engine. That engine may process speech locally or through its own online service, according to its settings and privacy policy. GestureFlow does not upload notification text to its Firebase services or advertising services.</p>
-  <p>Optional notification-listener access supports media controls. Optional root or Shizuku access supports additional device actions and button or shortcut functionality. These privileges are used for the features you configure. Screenshots, launched apps, custom intents, and automation broadcasts are handled by Android or their selected recipients; those apps and services have their own data practices.</p>
+  <p>Optional notification-listener access supports media controls and the notification actions you configure: clearing, snoozing, or opening notifications. These actions use only what Android needs to identify and act on a notification; they do not read or store notification text. Optional root or Shizuku access supports additional device actions and button or shortcut functionality. These privileges are used for the features you configure. Screenshots, launched apps, custom intents, and automation broadcasts are handled by Android or their selected recipients; those apps and services have their own data practices.</p>
 
   <h2>Sensors, context, and local learning</h2>
   <p>The app processes accelerometer, gyroscope, and proximity readings, along with device and context information such as screen and lock state, orientation, battery and charging state, audio playback, audio or call mode, connected audio/Bluetooth devices, Wi-Fi connection state, and time. Processing depends on the features and rules you enable.</p>
@@ -68,7 +69,7 @@
 
   <h2>Retention, deletion, and your choices</h2>
   <p>Local app data remains until removed through available app controls, Android’s app-data controls, or uninstallation. Uninstalling does not delete exported files, messages sent through email, purchases held by Google Play, or Community data stored remotely.</p>
-  <p>You can delete your own Community posts and remove your votes using the available Community controls while the app retains the associated Firebase identity. The client does not apply an automatic expiry to Community records. Deleting a post does not automatically delete its associated feedback or moderation reports. Those records require separate removal. Clearing app data or reinstalling may remove access to the identity needed to manage earlier submissions.</p>
+  <p>You can delete your own Community posts and remove your votes using the available Community controls while the app retains the associated Firebase identity. The client does not apply an automatic expiry to Community records. Deleting a post also deletes the votes stored with it. Moderation reports about the post are kept for review and are not removed automatically. Clearing app data or reinstalling may remove access to the identity needed to manage earlier submissions.</p>
   <p>To request deletion of Community records or support correspondence, email <a href="mailto:gabrieldrvss@gmail.com">gabrieldrvss@gmail.com</a> with enough information to locate the relevant records, such as the post title or ID. We may need to verify the request, and may be unable to identify an anonymous submission without sufficient information. Data retained by Google for its own services is subject to Google’s retention and deletion controls.</p>
   <p>You can disable each gesture feature independently, revoke Accessibility, notification-listener, Bluetooth, root, or Shizuku access as applicable, avoid Community participation, change available advertising choices, clear app data, or uninstall the app. These choices may limit related functionality.</p>
 
